@@ -1,0 +1,5 @@
+name: video_search_plugin
+version: 0.1.0
+description: Natural language video search using TwelveLabs
+operators:
+  - video_summary_operator

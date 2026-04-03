@@ -1,0 +1,21 @@
+Today, a huge amount of information is stored in videos, but videos are not easily searchable. If we want to find a specific moment in a video — 
+like when a person appears or when something happens — we usually have to watch or scrub through the entire video, which is time-consuming and 
+inefficient.
+
+Our goal was to make videos searchable just like text.
+
+So we built a system where users can upload a video, understand its content using AI, and then ask natural language questions about it. 
+For example, a user can ask ‘when do shopping bags appear?’ or ‘when do the two people cross the street?’ and instead of watching the 
+full video, our system gives a direct answer along with the exact timestamp.
+
+We use TwelveLabs to analyze and understand the video content. It helps us generate summaries and answer questions with temporal grounding, 
+meaning it can point to the exact moment in the video. We also use FiftyOne to explore video datasets and visualize the results at scale.
+
+In our demo, we first generate a summary of the video, and then we ask a question. The system returns an answer along with start and end times,
+ and we can directly jump to that moment in the video.
+
+This can be very useful in multiple real-world scenarios. For example, in education, students can quickly find specific explanations in 
+lecture videos. In content creation and editing, creators can instantly locate scenes without manually searching. In surveillance or security,
+ analysts can find events like a specific vehicle or action in large amounts of footage.
+
+Overall, our system makes video content easier to understand, search, and navigate by turning it into something that can be queried like text.
